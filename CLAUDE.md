@@ -49,9 +49,19 @@ Para testar localmente: o CORS de produção não aceita localhost, e testar con
 - Prova social só com depoimentos reais (prints de conversas). Nunca fotos ou nomes fictícios.
 - Respostas da loja não podem revelar se um e-mail já é cliente.
 
+## SEO
+
+Plano em `SEO_GEO_PLANO_CONCURSOPRO.md` (uma etapa por vez, com confirmação do usuário antes da próxima). Etapa 1 (fundação técnica) feita em 29/12/2026 na branch `seo-etapa-1`.
+
+- O JSON-LD do `index.html` repete 5 perguntas do FAQ: o texto precisa ser idêntico ao visível. Sem `Product`, `Review` nem `aggregateRating`.
+- Página nova: `title`, `description`, H1 único, `canonical` próprio (com `https://www.`), favicon, link no rodapé e entrada no `sitemap.xml`. Mudou o conteúdo de uma página: atualize o `<lastmod>` dela.
+- O redirecionamento para `https://www.` já é feito pelo Render.
+- Os ícones (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `assets/logo.png`) são cópias dos do app.
+
 ## Pendências
 
 1. Revisão jurídica de `termos.html` e `privacidade.html` (escritas em 06/11/2026, sem revisão de advogado).
+2. SEO: Etapa 2 (Sobre, Metodologia, Contato), que depende de informações do usuário, e depois a Etapa 3 (artigos e páginas por banca).
 
 Já feito (06/11/2026): janela de escolha publicada; compra e reembolso reais pela janela funcionando (o `sck` chega no webhook); site antigo do Netlify desativado; página gerada pela Hotmart despublicada.
 
