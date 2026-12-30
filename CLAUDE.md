@@ -51,11 +51,13 @@ Para testar localmente: o CORS de produção não aceita localhost, e testar con
 
 ## SEO
 
-Plano em `SEO_GEO_PLANO_CONCURSOPRO.md` (uma etapa por vez, com confirmação do usuário antes da próxima). Etapa 1 (fundação técnica) no ar desde 29/12/2026. Etapa 2 (`sobre.html`, `metodologia.html`, `contato.html`) feita em 29/12/2026. Etapa 3 em andamento: `blog/` com os artigos de desempenho, de priorização e de flashcards.
+Plano em `SEO_GEO_PLANO_CONCURSOPRO.md` (uma etapa por vez, com confirmação do usuário antes da próxima). Etapa 1 (fundação técnica) no ar desde 29/12/2026. Etapa 2 (`sobre.html`, `metodologia.html`, `contato.html`) e os três primeiros artigos da Etapa 3 (`blog/`: desempenho, priorização e flashcards) no ar desde 29/12/2026. O arquivo do plano fica fora do Git de propósito: o Render publica tudo o que está no repositório (este `CLAUDE.md` também abre no site; nunca escrever segredos aqui).
 
 - O JSON-LD do `index.html` repete 5 perguntas do FAQ: o texto precisa ser idêntico ao visível. Sem `Product`, `Review` nem `aggregateRating`.
 - Página nova: `title`, `description`, H1 único, `canonical` próprio (com `https://www.`), favicon, link no rodapé e entrada no `sitemap.xml`. Mudou o conteúdo de uma página: atualize o `<lastmod>` dela.
 - Fatos da Sobre e da Metodologia informados pelo usuário em 29/12/2026: começou em 2024, estrutura atual em 2026; criador é engenheiro de produção (o nome não é publicado); revisão contínua feita por ele e validação por usuários beta; edital retificado = simulado retificado, com aproveitamento das questões que continuam valendo; suporte só por e-mail. A Metodologia também descreve a geração, a checagem e o recurso do `concursoelite`: se isso mudar, atualize a página.
+- Google Search Console: propriedade do domínio verificada por registro TXT no Registro.br (não apagar) e `sitemap.xml` enviado em 29/12/2026. O Google relê o sitemap sozinho; página nova só precisa do pedido em "Inspeção de URL".
+- Depois do push, conferir se o Render publicou. O serviço da landing é o `concursopro-simulados.onrender.com` (não confundir com o do app).
 - O redirecionamento para `https://www.` já é feito pelo Render.
 - Blog (`blog/`, links a partir da raiz, com `/`): artigo novo entra em `blog/index.html` e no `sitemap.xml`. Exemplos com números são fictícios e avisam isso no texto. O artigo de desempenho descreve os números do `dados_demo` que aparecem no `app-painel.png` e no `app-priorizador.png`: se os prints mudarem, confira o texto. O de flashcards cita os intervalos do app (1, 3, 7, 15 e 30 dias): se mudarem, atualize. Autoria: "ConcursoPro".
 - Os ícones (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `assets/logo.png`) são cópias dos do app.
