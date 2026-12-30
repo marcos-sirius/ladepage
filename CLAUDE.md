@@ -63,7 +63,14 @@ Plano em `SEO_GEO_PLANO_CONCURSOPRO.md` (uma etapa por vez, com confirmação do
 ## Pendências
 
 1. Revisão jurídica de `termos.html` e `privacidade.html` (escritas em 06/11/2026, sem revisão de advogado).
-2. SEO, resto da Etapa 3: artigo de bancas (provas anteriores citadas com a fonte) e, depois, páginas por banca.
+2. SEO, resto da Etapa 3 (adiado pelo usuário em 29/12/2026, fica como melhoria):
+   - **Artigo de bancas:** "Como estudar para concursos da FGV, FCC e Cebraspe: diferenças entre as bancas", em `blog/como-estudar-para-cada-banca.html`. Palavras-chave: simulado FGV, simulado FCC, simulado Cebraspe, questões de concurso por banca.
+     - Pesquisar editais e provas oficiais recentes nos sites das bancas. Se bloquearem o acesso automático, pedir os PDFs ao usuário.
+     - Comparar só o que dá para comprovar: formato, número de alternativas, desconto por erro, tamanho dos enunciados e tipo de cobrança. Cada afirmação com a fonte e o link.
+     - Exemplos próprios no estilo de cada banca, sem copiar questões inteiras.
+     - Estrutura dos outros artigos: resposta direta no 1º parágrafo, exemplo prático, erros comuns, como aplicar, FAQ curto e chamada para a home.
+   - **Páginas de venda por banca**, só depois do artigo: `simulado-fgv`, `simulado-fcc` e `simulado-cebraspe`, cada uma com conteúdo próprio (nada de trocar só o nome da banca). Cesgranrio e Vunesp só se houver conteúdo original.
+3. SEO, Etapa 4: relatórios com dados reais e anonimizados dos alunos, só quando houver volume suficiente.
 
 Já feito (06/11/2026): janela de escolha publicada; compra e reembolso reais pela janela funcionando (o `sck` chega no webhook); site antigo do Netlify desativado; página gerada pela Hotmart despublicada.
 
