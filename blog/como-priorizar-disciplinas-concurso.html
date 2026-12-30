@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como priorizar disciplinas para concursos públicos</title>
+<meta name="description" content="Veja como priorizar disciplinas para concurso cruzando o peso no edital com seus erros. Inclui exemplo com números, matriz de prioridade e divisão de horas.">
+<link rel="canonical" href="https://www.concursoproelite.com.br/blog/como-priorizar-disciplinas-concurso.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ConcursoPro">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.concursoproelite.com.br/blog/como-priorizar-disciplinas-concurso.html">
+<meta property="og:title" content="Como priorizar disciplinas para concursos públicos">
+<meta property="og:description" content="Veja como priorizar disciplinas para concurso cruzando o peso no edital com seus erros. Inclui exemplo com números, matriz de prioridade e divisão de horas.">
+<meta property="og:image" content="https://www.concursoproelite.com.br/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Como priorizar disciplinas para concursos públicos usando o edital e seus resultados",
+  "description": "Veja como priorizar disciplinas para concurso cruzando o peso no edital com seus erros. Inclui exemplo com números, matriz de prioridade e divisão de horas.",
+  "url": "https://www.concursoproelite.com.br/blog/como-priorizar-disciplinas-concurso.html",
+  "mainEntityOfPage": "https://www.concursoproelite.com.br/blog/como-priorizar-disciplinas-concurso.html",
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "image": "https://www.concursoproelite.com.br/assets/app-priorizador.png",
+  "author": {
+    "@type": "Organization",
+    "name": "ConcursoPro",
+    "url": "https://www.concursoproelite.com.br/sobre.html"
+  },
+  "publisher": {
+    "@id": "https://www.concursoproelite.com.br/#organization",
+    "@type": "Organization",
+    "name": "ConcursoPro",
+    "url": "https://www.concursoproelite.com.br/"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Mesmo visual da landing (index.html). CSS repetido em sobre, metodologia, contato, termos, privacidade e blog/: ao mudar aqui, mude nas outras. */
+  :root{
+    --bg:#0B0B0C; --text:#ECE7DD; --text-dim:#8C877D; --accent:#B8934F; --line:#3A3733;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--bg); color:var(--text); font-family:var(--sans); line-height:1.5; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 32px; }
+  a:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  .skip-link{
+    position:absolute; left:16px; top:-60px; z-index:10;
+    background:var(--accent); color:#161310; padding:10px 16px;
+    font-weight:600; text-decoration:none; border-radius:2px; transition:top 0.2s ease;
+  }
+  .skip-link:focus{ top:16px; }
+  nav{ display:flex; justify-content:space-between; align-items:center; padding:28px 0; }
+  nav a{ color:var(--text-dim); text-decoration:none; font-size:0.9rem; transition:color 0.2s ease; }
+  nav a:hover{ color:var(--text); }
+  .brand{ font-family:var(--serif); font-weight:500; letter-spacing:0.01em; }
+  nav a.brand{ color:var(--text); font-size:1.15rem; }
+  .brand span{ color:var(--accent); }
+
+  .doc{ max-width:68ch; padding:48px 0 96px; }
+  .doc h1{
+    font-family:var(--serif); font-weight:500; font-size:clamp(2rem, 4vw, 2.8rem);
+    line-height:1.15; letter-spacing:-0.01em; text-wrap:balance;
+  }
+  .doc .updated{ margin-top:12px; color:var(--text-dim); font-size:0.88rem; }
+  .doc .intro{ margin-top:28px; color:var(--text-dim); font-size:1.05rem; line-height:1.7; }
+  .doc h2{
+    margin-top:48px; padding-top:28px; border-top:1px solid var(--line);
+    font-family:var(--serif); font-weight:500; font-size:1.4rem; line-height:1.3;
+  }
+  .doc h3{ margin-top:24px; font-size:1rem; font-weight:600; }
+  /* Só nas páginas do blog */
+  .doc ol{ margin-top:12px; padding-left:22px; }
+  .doc figure{ margin:28px 0 0; }
+  .doc figure img{ display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:3px; }
+  .doc figcaption{ margin-top:10px; color:var(--text-dim); font-size:0.84rem; line-height:1.6; }
+  .tabela{ margin-top:20px; overflow-x:auto; }
+  .tabela:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  .tabela table{ width:100%; border-collapse:collapse; font-size:0.9rem; line-height:1.45; }
+  .tabela caption{ text-align:left; color:var(--text-dim); font-size:0.84rem; padding-bottom:10px; }
+  .tabela th, .tabela td{ padding:10px 12px 10px 0; border-top:1px solid var(--line); text-align:left; vertical-align:top; color:var(--text-dim); font-weight:400; }
+  .tabela thead th, .tabela tbody th{ color:var(--text); font-weight:500; }
+  .aviso{ border-left:2px solid var(--accent); padding-left:16px; }
+  .chamada{ margin-top:48px; padding:22px 24px; border:1px solid var(--accent); border-radius:3px; }
+  .chamada p:first-child{ margin-top:0; }
+  .doc p, .doc li{ color:var(--text-dim); font-size:0.98rem; line-height:1.75; text-wrap:pretty; }
+  .doc p{ margin-top:14px; }
+  .doc ul{ margin-top:12px; padding-left:20px; }
+  .doc li + li{ margin-top:8px; }
+  .doc strong{ color:var(--text); font-weight:500; }
+  .doc a{ color:var(--text); text-underline-offset:3px; text-decoration-color:var(--line); transition:text-decoration-color 0.2s ease; }
+  .doc a:hover{ text-decoration-color:var(--accent); }
+  .nw{ white-space:nowrap; }
+
+  footer{
+    padding:36px 0; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; align-items:center;
+    color:var(--text-dim); font-size:0.82rem;
+  }
+  footer nav{ padding:0; display:flex; flex-wrap:wrap; justify-content:flex-start; gap:8px 20px; }
+  footer a{ color:var(--text-dim); text-decoration:none; transition:color 0.2s ease; }
+  footer a:hover, footer a[aria-current="page"]{ color:var(--text); }
+
+  @media (max-width: 860px){
+    .wrap{ padding:0 20px; }
+    .doc{ padding:24px 0 72px; }
+    .tabela table{ font-size:0.8rem; }
+    .tabela th, .tabela td{ padding-right:8px; }
+    footer{ flex-direction:column; gap:12px; align-items:flex-start; }
+  }
+  @media (prefers-reduced-motion: reduce){ *{ transition-duration:0s !important; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="wrap">
+  <header>
+    <nav aria-label="Principal">
+      <a href="/" class="brand" aria-label="ConcursoPro, início">Concurso<span>Pro</span></a>
+      <a href="/blog/">Todos os artigos</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="doc">
+    <h1>Como priorizar disciplinas para concursos públicos usando o edital e seus resultados</h1>
+    <p class="updated">Por <a href="/sobre.html">ConcursoPro</a> · Publicado em <time datetime="2026-12-29">29 de dezembro de 2026</time></p>
+    <p class="intro">Para priorizar disciplinas em um concurso, cruze duas informações: quanto cada matéria vale no edital e quanto você perde nela nos simulados. A prioridade é a disciplina com mais <strong>pontos perdidos</strong>, e não a que tem o pior percentual de acertos nem a que você acha mais difícil.</p>
+
+    <h2>Primeiro, descubra quanto vale cada disciplina</h2>
+    <p>Procure no edital o quadro de provas e anote, para cada matéria:</p>
+    <ul>
+      <li>o número de questões;</li>
+      <li>o valor ou peso de cada questão;</li>
+      <li>a nota mínima, se houver, na disciplina, no bloco ou na prova toda;</li>
+      <li>se o erro desconta pontos.</li>
+    </ul>
+    <p>O valor da disciplina é o número de questões vezes o valor de cada uma. Uma matéria com 10 questões de 2 pontos vale o mesmo que outra com 20 questões de 1 ponto.</p>
+
+    <h2>Depois, encontre os assuntos que mais se repetem</h2>
+    <p>O edital diz o que <em>pode</em> cair, mas raramente diz o que <em>mais</em> cai. Para isso, pegue provas anteriores da mesma banca, de cargos parecidos, e conte quantas questões saíram de cada assunto. Poucas provas já ajudam a separar o que é frequente do que é raro.</p>
+    <p>Confira se a lei ou o conteúdo não mudou desde aquela prova.</p>
+
+    <h2>Agora, cruze o peso com os seus erros</h2>
+    <p>Com o resultado de um ou mais simulados, faça a conta para cada disciplina:</p>
+    <p class="aviso"><strong>Pontos perdidos = questões não acertadas × valor da questão</strong></p>
+    <p>Se um erro anula um acerto, conte o erro em dobro e a questão em branco uma vez só.</p>
+
+    <h2>Exemplo prático com números</h2>
+    <p class="aviso"><strong>Dados fictícios.</strong> A prova e o resultado abaixo foram inventados para mostrar o cálculo. Não são de um concurso nem de um aluno real.</p>
+    <p>Imagine uma prova de múltipla escolha que vale 100 pontos, sem desconto por erro:</p>
+    <div class="tabela" tabindex="0" role="region" aria-label="Pontos perdidos por disciplina em uma prova de 100 pontos (dados fictícios)">
+      <table>
+        <caption>Pontos perdidos por disciplina em uma prova de 100 pontos (dados fictícios)</caption>
+        <thead><tr><th scope="col">Disciplina</th><th scope="col">Questões</th><th scope="col">Valor</th><th scope="col">Acertos</th><th scope="col">Pontos perdidos</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Conhecimentos Específicos</th><td>25</td><td>2</td><td>16 (64%)</td><td><strong>18</strong></td></tr>
+          <tr><th scope="row">Raciocínio Lógico</th><td>10</td><td>1</td><td>4 (40%)</td><td><strong>6</strong></td></tr>
+          <tr><th scope="row">Informática</th><td>10</td><td>1</td><td>5 (50%)</td><td><strong>5</strong></td></tr>
+          <tr><th scope="row">Língua Portuguesa</th><td>20</td><td>1</td><td>16 (80%)</td><td><strong>4</strong></td></tr>
+          <tr><th scope="row">Direito Constitucional</th><td>10</td><td>1</td><td>7 (70%)</td><td><strong>3</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Pelo percentual de acertos, a pior matéria é Raciocínio Lógico, com 40%. Muita gente começaria por ela. Mas Conhecimentos Específicos, com 64% de acertos, custa <strong>18 pontos</strong>: três vezes mais, e metade de tudo o que foi perdido.</p>
+    <p>As três primeiras disciplinas somam 29 dos 36 pontos perdidos, cerca de 80%. É a lógica do princípio de Pareto: poucas causas explicam a maior parte do resultado.</p>
+
+    <h2>Monte a sua matriz de prioridade</h2>
+    <p>Pontos perdidos dizem onde está o ganho. Falta considerar o esforço: há assuntos que você recupera em uma tarde e outros que pedem semanas.</p>
+    <div class="tabela" tabindex="0" role="region" aria-label="Matriz de prioridade: pontos perdidos e esforço">
+      <table>
+        <caption>Matriz de prioridade: pontos perdidos e esforço</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Recupera rápido</th><th scope="col">Leva mais tempo</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Perde muitos pontos</th><td><strong>Comece aqui.</strong></td><td>Reserve um horário fixo toda semana.</td></tr>
+          <tr><th scope="row">Perde poucos pontos</th><td>Encaixe nos intervalos e nas revisões.</td><td>Deixe para o fim ou faça só o essencial.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>A exceção é a nota mínima.</strong> Se você está abaixo do mínimo de uma disciplina ou de um bloco, ela passa na frente de todas, mesmo que valha pouco. Sem o mínimo, o resto da nota não conta.</p>
+
+    <h2>Distribua o tempo de estudo</h2>
+    <p>Um bom ponto de partida é dividir as horas na proporção dos pontos perdidos. Com 10 horas por semana, o exemplo ficaria assim, com valores arredondados:</p>
+    <div class="tabela" tabindex="0" role="region" aria-label="Divisão de 10 horas semanais pelo exemplo (dados fictícios)">
+      <table>
+        <caption>Divisão de 10 horas semanais pelo exemplo (dados fictícios)</caption>
+        <thead><tr><th scope="col">Disciplina</th><th scope="col">Tempo por semana</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Conhecimentos Específicos</th><td>5h</td></tr>
+          <tr><th scope="row">Raciocínio Lógico</th><td>1h40</td></tr>
+          <tr><th scope="row">Informática</th><td>1h20</td></tr>
+          <tr><th scope="row">Língua Portuguesa</th><td>1h10</td></tr>
+          <tr><th scope="row">Direito Constitucional</th><td>50min</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Repare que nenhuma matéria ficou com zero. Aquilo que você já domina ainda precisa de revisão para não cair. Ajuste os números à sua rotina e refaça a conta a cada simulado.</p>
+
+    <h2>Como o Priorizador da ConcursoPro faz essa conta</h2>
+    <p>O Priorizador de estudos ordena as disciplinas e os assuntos pelos pontos perdidos nos seus simulados. Ele usa o valor da questão cadastrado a partir do edital e, no certo e errado, conta o erro em dobro.</p>
+    <figure>
+      <img src="/assets/app-priorizador.png" width="2000" height="1153" alt="Priorizador de estudos com três disciplinas ordenadas por pontos perdidos: Controle Externo, 13; Direito Administrativo, 5; Contabilidade Pública, 3" loading="lazy">
+      <figcaption>Tela com dados de demonstração, de um concurso fictício de certo e errado. As duas primeiras disciplinas passam de 80% dos pontos perdidos.</figcaption>
+    </figure>
+
+    <h2>Erros comuns ao priorizar matérias</h2>
+    <ul>
+      <li><strong>Dar o mesmo tempo para todas</strong>, como se valessem igual.</li>
+      <li><strong>Estudar o que você gosta</strong>, porque o avanço parece mais fácil.</li>
+      <li><strong>Seguir só o pior percentual</strong>, sem olhar o valor da matéria.</li>
+      <li><strong>Abandonar o que já vai bem</strong> e perder ali os pontos que ganhou em outro lugar.</li>
+      <li><strong>Definir a prioridade uma vez</strong> e nunca mais refazer a conta.</li>
+    </ul>
+
+    <h2>Como aplicar hoje</h2>
+    <ol>
+      <li>Copie o quadro de provas do edital para uma planilha.</li>
+      <li>Acrescente os seus acertos do último simulado.</li>
+      <li>Calcule os pontos perdidos e ordene da maior perda para a menor.</li>
+      <li>Verifique se há risco em alguma nota mínima.</li>
+      <li>Divida as horas da semana e escolha os assuntos de cada bloco.</li>
+    </ol>
+    <p>Ainda não tem um simulado corrigido? Comece por <a href="/blog/como-analisar-desempenho-em-simulados.html">como analisar seu desempenho em simulados</a>.</p>
+
+    <h2>Perguntas frequentes</h2>
+    <h3>Devo começar pela matéria com mais questões?</h3>
+    <p>Enquanto você não tem resultados de simulado, sim: o peso no edital é a melhor pista. Depois do primeiro simulado, use os pontos perdidos.</p>
+    <h3>O que fazer se o edital ainda não saiu?</h3>
+    <p>Use o último edital do mesmo cargo ou de um órgão parecido e priorize as disciplinas que costumam se repetir. Refaça a conta quando o novo sair.</p>
+    <h3>De quanto em quanto tempo devo rever a prioridade?</h3>
+    <p>A cada simulado corrigido, ou quando houver retificação no edital.</p>
+
+    <div class="chamada">
+      <p>Na ConcursoPro, essa conta sai pronta depois de cada simulado. As questões são geradas com IA, no estilo da banca, a partir do edital do seu concurso.</p>
+      <p><a href="/#teste">Teste cinco questões</a> na página inicial ou <a href="/#pacote">conheça o pacote de 12 simulados</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© ConcursoPro</p>
+    <nav aria-label="Institucional">
+      <a href="/sobre.html">Sobre</a>
+      <a href="/metodologia.html">Metodologia</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contato.html">Contato</a>
+      <a href="/termos.html">Termos</a>
+      <a href="/privacidade.html">Privacidade</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>

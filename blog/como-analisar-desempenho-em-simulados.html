@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como analisar seu desempenho em simulados de concursos</title>
+<meta name="description" content="Aprenda a analisar seu desempenho em simulados além da nota: pontos perdidos, erros por assunto e evolução, com exemplo de relatório passo a passo.">
+<link rel="canonical" href="https://www.concursoproelite.com.br/blog/como-analisar-desempenho-em-simulados.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ConcursoPro">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.concursoproelite.com.br/blog/como-analisar-desempenho-em-simulados.html">
+<meta property="og:title" content="Como analisar seu desempenho em simulados de concursos">
+<meta property="og:description" content="Aprenda a analisar seu desempenho em simulados além da nota: pontos perdidos, erros por assunto e evolução, com exemplo de relatório passo a passo.">
+<meta property="og:image" content="https://www.concursoproelite.com.br/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Como analisar seu desempenho em simulados de concursos e identificar seus pontos fracos",
+  "description": "Aprenda a analisar seu desempenho em simulados além da nota: pontos perdidos, erros por assunto e evolução, com exemplo de relatório passo a passo.",
+  "url": "https://www.concursoproelite.com.br/blog/como-analisar-desempenho-em-simulados.html",
+  "mainEntityOfPage": "https://www.concursoproelite.com.br/blog/como-analisar-desempenho-em-simulados.html",
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "image": "https://www.concursoproelite.com.br/assets/app-painel.png",
+  "author": {
+    "@type": "Organization",
+    "name": "ConcursoPro",
+    "url": "https://www.concursoproelite.com.br/sobre.html"
+  },
+  "publisher": {
+    "@id": "https://www.concursoproelite.com.br/#organization",
+    "@type": "Organization",
+    "name": "ConcursoPro",
+    "url": "https://www.concursoproelite.com.br/"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Mesmo visual da landing (index.html). CSS repetido em sobre, metodologia, contato, termos, privacidade e blog/: ao mudar aqui, mude nas outras. */
+  :root{
+    --bg:#0B0B0C; --text:#ECE7DD; --text-dim:#8C877D; --accent:#B8934F; --line:#3A3733;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--bg); color:var(--text); font-family:var(--sans); line-height:1.5; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 32px; }
+  a:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  .skip-link{
+    position:absolute; left:16px; top:-60px; z-index:10;
+    background:var(--accent); color:#161310; padding:10px 16px;
+    font-weight:600; text-decoration:none; border-radius:2px; transition:top 0.2s ease;
+  }
+  .skip-link:focus{ top:16px; }
+  nav{ display:flex; justify-content:space-between; align-items:center; padding:28px 0; }
+  nav a{ color:var(--text-dim); text-decoration:none; font-size:0.9rem; transition:color 0.2s ease; }
+  nav a:hover{ color:var(--text); }
+  .brand{ font-family:var(--serif); font-weight:500; letter-spacing:0.01em; }
+  nav a.brand{ color:var(--text); font-size:1.15rem; }
+  .brand span{ color:var(--accent); }
+
+  .doc{ max-width:68ch; padding:48px 0 96px; }
+  .doc h1{
+    font-family:var(--serif); font-weight:500; font-size:clamp(2rem, 4vw, 2.8rem);
+    line-height:1.15; letter-spacing:-0.01em; text-wrap:balance;
+  }
+  .doc .updated{ margin-top:12px; color:var(--text-dim); font-size:0.88rem; }
+  .doc .intro{ margin-top:28px; color:var(--text-dim); font-size:1.05rem; line-height:1.7; }
+  .doc h2{
+    margin-top:48px; padding-top:28px; border-top:1px solid var(--line);
+    font-family:var(--serif); font-weight:500; font-size:1.4rem; line-height:1.3;
+  }
+  .doc h3{ margin-top:24px; font-size:1rem; font-weight:600; }
+  /* Só nas páginas do blog */
+  .doc ol{ margin-top:12px; padding-left:22px; }
+  .doc figure{ margin:28px 0 0; }
+  .doc figure img{ display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:3px; }
+  .doc figcaption{ margin-top:10px; color:var(--text-dim); font-size:0.84rem; line-height:1.6; }
+  .tabela{ margin-top:20px; overflow-x:auto; }
+  .tabela:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  .tabela table{ width:100%; border-collapse:collapse; font-size:0.9rem; line-height:1.45; }
+  .tabela caption{ text-align:left; color:var(--text-dim); font-size:0.84rem; padding-bottom:10px; }
+  .tabela th, .tabela td{ padding:10px 12px 10px 0; border-top:1px solid var(--line); text-align:left; vertical-align:top; color:var(--text-dim); font-weight:400; }
+  .tabela thead th, .tabela tbody th{ color:var(--text); font-weight:500; }
+  .aviso{ border-left:2px solid var(--accent); padding-left:16px; }
+  .chamada{ margin-top:48px; padding:22px 24px; border:1px solid var(--accent); border-radius:3px; }
+  .chamada p:first-child{ margin-top:0; }
+  .doc p, .doc li{ color:var(--text-dim); font-size:0.98rem; line-height:1.75; text-wrap:pretty; }
+  .doc p{ margin-top:14px; }
+  .doc ul{ margin-top:12px; padding-left:20px; }
+  .doc li + li{ margin-top:8px; }
+  .doc strong{ color:var(--text); font-weight:500; }
+  .doc a{ color:var(--text); text-underline-offset:3px; text-decoration-color:var(--line); transition:text-decoration-color 0.2s ease; }
+  .doc a:hover{ text-decoration-color:var(--accent); }
+  .nw{ white-space:nowrap; }
+
+  footer{
+    padding:36px 0; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; align-items:center;
+    color:var(--text-dim); font-size:0.82rem;
+  }
+  footer nav{ padding:0; display:flex; flex-wrap:wrap; justify-content:flex-start; gap:8px 20px; }
+  footer a{ color:var(--text-dim); text-decoration:none; transition:color 0.2s ease; }
+  footer a:hover, footer a[aria-current="page"]{ color:var(--text); }
+
+  @media (max-width: 860px){
+    .wrap{ padding:0 20px; }
+    .doc{ padding:24px 0 72px; }
+    .tabela table{ font-size:0.8rem; }
+    .tabela th, .tabela td{ padding-right:8px; }
+    footer{ flex-direction:column; gap:12px; align-items:flex-start; }
+  }
+  @media (prefers-reduced-motion: reduce){ *{ transition-duration:0s !important; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="wrap">
+  <header>
+    <nav aria-label="Principal">
+      <a href="/" class="brand" aria-label="ConcursoPro, início">Concurso<span>Pro</span></a>
+      <a href="/blog/">Todos os artigos</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="doc">
+    <h1>Como analisar seu desempenho em simulados de concursos e identificar seus pontos fracos</h1>
+    <p class="updated">Por <a href="/sobre.html">ConcursoPro</a> · Publicado em <time datetime="2026-12-29">29 de dezembro de 2026</time></p>
+    <p class="intro">Para analisar seu desempenho em simulados de concursos, não pare na nota final. Some os pontos perdidos em cada disciplina, veja quais assuntos concentram os erros, descubra por que você errou e compare o resultado com os simulados anteriores. O que aparece no topo da lista é o que você estuda primeiro.</p>
+
+    <h2>Percentual de acertos não é o mesmo que desempenho</h2>
+    <p>O percentual trata todas as questões como iguais. A prova nem sempre faz isso. Três fatores mudam a conta:</p>
+    <ul>
+      <li><strong>Valor da questão:</strong> em muitos editais, as questões de conhecimentos específicos valem mais do que as básicas.</li>
+      <li><strong>Penalidade por erro:</strong> em provas de certo e errado que descontam pontos, um erro costuma anular um acerto. Errar custa mais do que deixar em branco. Confira a regra no seu edital.</li>
+      <li><strong>Notas mínimas:</strong> alguns editais eliminam quem não atinge um mínimo em um bloco ou disciplina, mesmo com boa nota geral.</li>
+    </ul>
+    <p>Por isso, a medida mais útil é a de <strong>pontos perdidos</strong>: quanto cada erro e cada questão em branco tirou da sua nota.</p>
+
+    <h2>Como analisar um simulado em 5 passos</h2>
+    <h3>1. Some os pontos perdidos por disciplina</h3>
+    <p>Multiplique as questões que você não acertou pelo valor de cada uma. Se a prova desconta erros, conte o erro em dobro: você deixa de ganhar o ponto e ainda perde outro.</p>
+    <h3>2. Ordene da maior perda para a menor</h3>
+    <p>Em geral, poucas disciplinas concentram a maior parte da perda. São elas que mais podem aumentar a sua nota.</p>
+    <h3>3. Desça para o assunto</h3>
+    <p>"Preciso estudar Direito Administrativo" é amplo demais. "Errei três questões de licitações" já diz o que abrir amanhã.</p>
+    <h3>4. Descubra o motivo de cada erro</h3>
+    <ul>
+      <li><strong>Não sabia o conteúdo:</strong> volte à teoria daquele assunto.</li>
+      <li><strong>Sabia, mas esqueceu:</strong> falta revisão. Flashcards ajudam.</li>
+      <li><strong>Leu errado ou caiu na pegadinha:</strong> treine mais questões da banca e marque as palavras que mudam o sentido.</li>
+      <li><strong>Faltou tempo:</strong> reveja a ordem de resolução e o tempo por questão.</li>
+    </ul>
+    <h3>5. Compare com os simulados anteriores</h3>
+    <p>Um simulado é uma foto. A tendência só aparece com vários, de preferência com a mesma distribuição de matérias e feitos nas mesmas condições.</p>
+
+    <h2>Exemplo prático: a nota subiu, mas o problema continuou</h2>
+    <p class="aviso"><strong>Dados fictícios.</strong> Os números e as telas abaixo são de uma conta de demonstração, criada para mostrar o método. Não são de um aluno real.</p>
+    <p>Uma candidata fez três simulados de 12 itens de certo e errado, em que cada erro anula um acerto:</p>
+    <div class="tabela" tabindex="0" role="region" aria-label="Evolução geral nos três simulados (dados fictícios)">
+      <table>
+        <caption>Evolução geral nos três simulados (dados fictícios)</caption>
+        <thead><tr><th scope="col">Simulado</th><th scope="col">Acertos</th><th scope="col">Erros</th><th scope="col">Em branco</th><th scope="col">Percentual</th><th scope="col">Pontos líquidos</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1º</th><td>7</td><td>4</td><td>1</td><td>58,3%</td><td>3</td></tr>
+          <tr><th scope="row">2º</th><td>8</td><td>3</td><td>1</td><td>66,7%</td><td>5</td></tr>
+          <tr><th scope="row">3º</th><td>9</td><td>2</td><td>1</td><td>75%</td><td>7</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure>
+      <img src="/assets/app-painel.png" width="2000" height="1151" alt="Painel com três simulados feitos, com notas de 58,3%, 66,7% e 75%, e média de 66,7%" loading="lazy">
+      <figcaption>Painel da conta de demonstração, com a nota de cada simulado.</figcaption>
+    </figure>
+    <p>Pela nota, tudo vai bem. Agora veja os pontos perdidos por disciplina, contando 2 para cada erro e 1 para cada item em branco:</p>
+    <div class="tabela" tabindex="0" role="region" aria-label="Pontos perdidos por disciplina em cada simulado (dados fictícios)">
+      <table>
+        <caption>Pontos perdidos por disciplina em cada simulado (dados fictícios)</caption>
+        <thead><tr><th scope="col">Disciplina</th><th scope="col">1º</th><th scope="col">2º</th><th scope="col">3º</th><th scope="col">Total</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Controle Externo</th><td>4</td><td>5</td><td>4</td><td><strong>13</strong></td></tr>
+          <tr><th scope="row">Direito Administrativo</th><td>3</td><td>2</td><td>0</td><td><strong>5</strong></td></tr>
+          <tr><th scope="row">Contabilidade Pública</th><td>2</td><td>0</td><td>1</td><td><strong>3</strong></td></tr>
+          <tr><th scope="row">Língua Portuguesa</th><td>0</td><td>0</td><td>0</td><td><strong>0</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>A melhora veio quase toda de Direito Administrativo, que caiu de 3 pontos perdidos para zero. <strong>Controle Externo não saiu do lugar</strong> e responde por 13 dos 21 pontos perdidos, ou 62% do total. É ali que está o próximo ganho de nota, e o percentual geral escondia isso.</p>
+    <figure>
+      <img src="/assets/app-priorizador.png" width="2000" height="1153" alt="Priorizador de estudos com Controle Externo em primeiro, 13 pontos perdidos, seguido de Direito Administrativo, com 5, e Contabilidade Pública, com 3" loading="lazy">
+      <figcaption>A mesma conta no Priorizador de estudos da ConcursoPro (dados de demonstração).</figcaption>
+    </figure>
+
+    <h2>Erros comuns ao analisar simulados</h2>
+    <ul>
+      <li><strong>Olhar só a nota final</strong> e passar para o próximo simulado.</li>
+      <li><strong>Corrigir só o que errou.</strong> Acerto no chute também é ponto fraco: marque as questões em que você ficou em dúvida.</li>
+      <li><strong>Tirar conclusões de poucas questões.</strong> Um erro em duas questões dá 50%, mas ainda diz pouco. Espere o padrão se repetir.</li>
+      <li><strong>Comparar provas muito diferentes</strong> em banca, tamanho ou dificuldade.</li>
+      <li><strong>Refazer o mesmo simulado logo em seguida</strong> e tomar a nota como evolução. Parte dela é memória das respostas.</li>
+    </ul>
+
+    <h2>Como aplicar a partir do próximo simulado</h2>
+    <ol>
+      <li>Faça a prova com tempo marcado e sem consulta.</li>
+      <li>Anote, durante a prova, as questões em que ficou em dúvida.</li>
+      <li>Na correção, registre disciplina, assunto e motivo de cada erro.</li>
+      <li>Some os pontos perdidos e escolha até três assuntos para a semana.</li>
+      <li>Estude, revise e confira no simulado seguinte se a perda naqueles assuntos caiu.</li>
+    </ol>
+    <p>Para transformar essa lista em horas de estudo, veja <a href="/blog/como-priorizar-disciplinas-concurso.html">como priorizar disciplinas usando o edital e seus resultados</a>.</p>
+
+    <h2>Perguntas frequentes</h2>
+    <h3>Qual é um bom percentual de acertos em simulados?</h3>
+    <p>Não existe um número único. Depende do concurso, da concorrência e da dificuldade do simulado. Como referência, use os mínimos do edital e as notas de corte de provas anteriores do mesmo cargo, quando a banca as divulga.</p>
+    <h3>Quantos simulados devo fazer?</h3>
+    <p>Depende do tempo até a prova e do tamanho do edital. O limite prático é a revisão: se você não consegue corrigir e estudar os erros de um, ainda não é hora do próximo.</p>
+    <h3>Deixar em branco é pior do que errar?</h3>
+    <p>Se a prova não desconta erros, responda tudo. Se um erro anula um acerto, deixar em branco pode compensar quando você não faz ideia da resposta.</p>
+
+    <div class="chamada">
+      <p>Na ConcursoPro, essa conta sai pronta depois de cada simulado. As questões são geradas com IA, no estilo da banca, a partir do edital do seu concurso.</p>
+      <p><a href="/#teste">Teste cinco questões</a> na página inicial ou <a href="/#pacote">conheça o pacote de 12 simulados</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© ConcursoPro</p>
+    <nav aria-label="Institucional">
+      <a href="/sobre.html">Sobre</a>
+      <a href="/metodologia.html">Metodologia</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contato.html">Contato</a>
+      <a href="/termos.html">Termos</a>
+      <a href="/privacidade.html">Privacidade</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>
