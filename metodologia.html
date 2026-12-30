@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metodologia: como os simulados são feitos | ConcursoPro</title>
+<meta name="description" content="Entenda como a ConcursoPro monta simulados a partir do edital, usa inteligência artificial no estilo da banca, revisa as questões e corrige erros.">
+<link rel="canonical" href="https://www.concursoproelite.com.br/metodologia.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConcursoPro">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.concursoproelite.com.br/metodologia.html">
+<meta property="og:title" content="Metodologia: como os simulados são feitos | ConcursoPro">
+<meta property="og:description" content="Entenda como a ConcursoPro monta simulados a partir do edital, usa inteligência artificial no estilo da banca, revisa as questões e corrige erros.">
+<meta property="og:image" content="https://www.concursoproelite.com.br/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Mesmo visual da landing (index.html). CSS repetido em sobre, metodologia, contato, termos e privacidade: ao mudar aqui, mude nas outras. */
+  :root{
+    --bg:#0B0B0C; --text:#ECE7DD; --text-dim:#8C877D; --accent:#B8934F; --line:#3A3733;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--bg); color:var(--text); font-family:var(--sans); line-height:1.5; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 32px; }
+  a:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  .skip-link{
+    position:absolute; left:16px; top:-60px; z-index:10;
+    background:var(--accent); color:#161310; padding:10px 16px;
+    font-weight:600; text-decoration:none; border-radius:2px; transition:top 0.2s ease;
+  }
+  .skip-link:focus{ top:16px; }
+  nav{ display:flex; justify-content:space-between; align-items:center; padding:28px 0; }
+  nav a{ color:var(--text-dim); text-decoration:none; font-size:0.9rem; transition:color 0.2s ease; }
+  nav a:hover{ color:var(--text); }
+  .brand{ font-family:var(--serif); font-weight:500; letter-spacing:0.01em; }
+  nav a.brand{ color:var(--text); font-size:1.15rem; }
+  .brand span{ color:var(--accent); }
+
+  .doc{ max-width:68ch; padding:48px 0 96px; }
+  .doc h1{
+    font-family:var(--serif); font-weight:500; font-size:clamp(2rem, 4vw, 2.8rem);
+    line-height:1.15; letter-spacing:-0.01em; text-wrap:balance;
+  }
+  .doc .updated{ margin-top:12px; color:var(--text-dim); font-size:0.88rem; }
+  .doc .intro{ margin-top:28px; color:var(--text-dim); font-size:1.05rem; line-height:1.7; }
+  .doc h2{
+    margin-top:48px; padding-top:28px; border-top:1px solid var(--line);
+    font-family:var(--serif); font-weight:500; font-size:1.4rem; line-height:1.3;
+  }
+  .doc h3{ margin-top:24px; font-size:1rem; font-weight:600; }
+  .doc p, .doc li{ color:var(--text-dim); font-size:0.98rem; line-height:1.75; text-wrap:pretty; }
+  .doc p{ margin-top:14px; }
+  .doc ul{ margin-top:12px; padding-left:20px; }
+  .doc li + li{ margin-top:8px; }
+  .doc strong{ color:var(--text); font-weight:500; }
+  .doc a{ color:var(--text); text-underline-offset:3px; text-decoration-color:var(--line); transition:text-decoration-color 0.2s ease; }
+  .doc a:hover{ text-decoration-color:var(--accent); }
+  .nw{ white-space:nowrap; }
+
+  footer{
+    padding:36px 0; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; align-items:center;
+    color:var(--text-dim); font-size:0.82rem;
+  }
+  footer nav{ padding:0; display:flex; flex-wrap:wrap; justify-content:flex-start; gap:8px 20px; }
+  footer a{ color:var(--text-dim); text-decoration:none; transition:color 0.2s ease; }
+  footer a:hover, footer a[aria-current="page"]{ color:var(--text); }
+
+  @media (max-width: 860px){
+    .wrap{ padding:0 20px; }
+    .doc{ padding:24px 0 72px; }
+    footer{ flex-direction:column; gap:12px; align-items:flex-start; }
+  }
+  @media (prefers-reduced-motion: reduce){ *{ transition-duration:0s !important; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="wrap">
+  <header>
+    <nav aria-label="Principal">
+      <a href="/" class="brand" aria-label="ConcursoPro, início">Concurso<span>Pro</span></a>
+      <a href="/">Voltar ao início</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="doc">
+    <h1>Metodologia ConcursoPro</h1>
+    <p class="intro">Os simulados da ConcursoPro partem do edital do concurso. As questões são geradas com inteligência artificial no estilo da banca, passam por checagens automáticas e por revisão contínua, e podem ser contestadas por quem as responde.</p>
+
+    <h2>Como os assuntos são definidos a partir do edital?</h2>
+    <p>O conteúdo programático é mapeado tema por tema, dentro de cada disciplina. O edital também define o número de questões, a distribuição entre as matérias e o formato: múltipla escolha ou certo e errado.</p>
+    <p>Dentro de cada disciplina, os temas que mais caem recebem mais peso e aparecem mais nos simulados.</p>
+
+    <h2>Como a inteligência artificial é usada?</h2>
+    <p>Para cada questão, a IA recebe a banca, o nível do cargo, a disciplina e o tema do edital. Ela é orientada a seguir o estilo da banca: o tamanho do enunciado, o tipo de pegadinha e o grau de dificuldade.</p>
+    <p>A IA também recebe os pontos já cobrados naquele tema, para evitar questões repetidas. Nas de múltipla escolha, cada alternativa errada deve representar um erro diferente, do tipo que um candidato cometeria.</p>
+
+    <h2>As questões são revisadas?</h2>
+    <p>Sim, em três frentes:</p>
+    <ul>
+      <li><strong>Checagem automática:</strong> antes de entrar no banco, o sistema confere a estrutura da questão, como a quantidade de alternativas, a existência de um único gabarito e a ausência de alternativas repetidas. O que não passa é descartado. Essa checagem avalia a forma, não o conteúdo.</li>
+      <li><strong>Revisão contínua:</strong> o criador da plataforma revisa as questões continuamente e as usa na própria preparação para concursos.</li>
+      <li><strong>Usuários beta:</strong> candidatos testaram as questões atuais e enviaram comentários sobre elas. Alguns relataram semelhança com questões que encontraram na prova. É a experiência deles, não uma promessa: a prova real pode ser diferente.</li>
+    </ul>
+    <p>Mesmo com esses cuidados, uma questão pode ter erro. Por isso existe o recurso.</p>
+
+    <h2>O que acontece quando uma questão tem erro?</h2>
+    <p>Você pode enviar um recurso contra qualquer questão, dentro da plataforma. O pedido é analisado e respondido com fundamentação. Se for aceito, a questão é corrigida ou anulada, e as notas afetadas são recalculadas. Questão anulada conta como acerto para quem a respondeu.</p>
+
+    <h2>Como é a correção comentada?</h2>
+    <p>Na múltipla escolha, o comentário explica por que a resposta certa está certa e qual é o erro de cada uma das outras. No certo e errado, cada item tem a sua explicação.</p>
+    <p>Depois da prova, o Priorizador de estudos ordena disciplinas e assuntos pelos <strong>pontos perdidos</strong>, em erros e em branco. Quando o edital dá valores diferentes às questões, esse valor entra na conta. Assim, você vê primeiro o que mais pesa na sua nota.</p>
+
+    <h2>Qual é a diferença entre uma questão oficial e uma da ConcursoPro?</h2>
+    <p>A <strong>questão oficial</strong> foi elaborada pela banca e aplicada em uma prova anterior. A <strong>questão da ConcursoPro</strong> é inédita, gerada com inteligência artificial a partir do edital e do estilo da banca. Ela não foi escrita nem aprovada pela banca.</p>
+    <p>As duas se complementam: provas anteriores mostram o que a banca já cobrou, e os simulados treinam o conteúdo do seu edital no formato da prova.</p>
+
+    <h2>E se o edital mudar?</h2>
+    <ul>
+      <li><strong>Edital retificado:</strong> os simulados também são retificados. As questões que continuam dentro do edital são aproveitadas.</li>
+      <li><strong>Edital novo:</strong> é um novo pacote, montado para aquele edital. Quem já é aluno paga 40% a menos.</li>
+    </ul>
+
+    <h2>Experimente</h2>
+    <p>Você pode <a href="/#teste">responder a cinco questões na página inicial</a>, com a correção na hora. Se ficou alguma dúvida, <a href="contato.html">fale com a gente</a>.</p>
+  </main>
+
+  <footer>
+    <p>© ConcursoPro</p>
+    <nav aria-label="Institucional">
+      <a href="sobre.html">Sobre</a>
+      <a href="metodologia.html" aria-current="page">Metodologia</a>
+      <a href="contato.html">Contato</a>
+      <a href="termos.html">Termos</a>
+      <a href="privacidade.html">Privacidade</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>
